@@ -1,0 +1,44 @@
+{% extends "base.html" %} {% block title %}Nos Vans - NomadGo{% endblock %} {% block content %}
+<section class="vans-list">
+  <div class="container">
+    <h1>Nos Vans</h1>
+    <p class="subtitle">Découvrez notre flotte de vans aménagés</p>
+
+    {% if vans %}
+    <div class="vans-grid">
+      {% for van in vans %}
+      <div class="van-card">
+        {% if van.image_url %}
+        <img src="{{ van.image_url }}" alt="{{ van.name }}" class="van-image" />
+        {% else %}
+        <div class="van-image placeholder">🚐</div>
+        {% endif %}
+
+        <div class="van-info">
+          <h2>{{ van.name }}</h2>
+          <p class="description">{{ van.description }}</p>
+
+          <div class="van-details">
+            <span class="capacity">👥 {{ van.capacity }} personnes</span>
+            <span class="price">{{ van.price_per_day }}€/jour</span>
+          </div>
+
+          {% if van.available %}
+          <span class="badge available">Disponible</span>
+          {% else %}
+          <span class="badge unavailable">Indisponible</span>
+          {% endif %}
+
+          <a href="/vans/{{ van.id }}" class="btn btn-primary">Voir détails</a>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    {% else %}
+    <div class="no-vans">
+      <p>Aucun van disponible pour le moment.</p>
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

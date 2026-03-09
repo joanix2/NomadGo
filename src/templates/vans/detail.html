@@ -1,0 +1,49 @@
+{% extends "base.html" %} {% block title %}{{ van.name }} - NomadGo{% endblock %} {% block content %}
+<section class="van-detail">
+  <div class="container">
+    <a href="/vans" class="back-link">← Retour à la liste</a>
+
+    <div class="van-detail-content">
+      <div class="van-detail-image">
+        {% if van.image_url %}
+        <img src="{{ van.image_url }}" alt="{{ van.name }}" />
+        {% else %}
+        <div class="placeholder-large">🚐</div>
+        {% endif %}
+      </div>
+
+      <div class="van-detail-info">
+        <h1>{{ van.name }}</h1>
+
+        <div class="van-meta">
+          <span class="price-large">{{ van.price_per_day }}€ / jour</span>
+          {% if van.available %}
+          <span class="badge available large">Disponible</span>
+          {% else %}
+          <span class="badge unavailable large">Indisponible</span>
+          {% endif %}
+        </div>
+
+        <h2>Description</h2>
+        <p>{{ van.description }}</p>
+
+        <h2>Caractéristiques</h2>
+        <div class="features-list">
+          <div class="feature-item">
+            <span class="icon">👥</span>
+            <span>Capacité: {{ van.capacity }} personnes</span>
+          </div>
+        </div>
+
+        <div class="actions">
+          {% if van.available %}
+          <a href="/contact" class="btn btn-primary large">Réserver ce van</a>
+          {% else %}
+          <button disabled class="btn btn-disabled large">Non disponible</button>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
