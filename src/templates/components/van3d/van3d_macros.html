@@ -1,0 +1,13 @@
+{# Macro pour le composant 3D #} {% macro van_3d_viewer() %}
+<div class="van-3d-container">
+  <div class="van-3d-viewer" id="van3d">
+    <div class="van-3d-loader" id="van3d-loader">
+      <div class="loader-spinner"></div>
+      <p>Chargement du modèle 3D...</p>
+    </div>
+  </div>
+  <div class="van-3d-controls">
+    <p class="van-3d-hint">💡 Utilisez la souris pour tourner • Molette pour zoomer</p>
+  </div>
+</div>
+{% endmacro %}
