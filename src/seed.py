@@ -3,8 +3,8 @@ Script pour peupler la base de données avec des données initiales.
 À exécuter une fois pour initialiser les vans.
 """
 
-from database import SessionLocal, engine, Base
-from models import Van
+from .database import SessionLocal, engine, Base
+from .models import Van
 
 # Créer les tables
 Base.metadata.create_all(bind=engine)

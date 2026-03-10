@@ -3,8 +3,12 @@ from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 from sqlalchemy.orm import Session
 
-from ..database import get_db
-from ..models import Van
+try:
+    from ..database import get_db
+    from ..models import Van
+except ImportError:
+    from database import get_db
+    from models import Van
 
 router = APIRouter(prefix="/vans", tags=["vans"])
 templates = Jinja2Templates(directory="src/templates")

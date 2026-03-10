@@ -1,0 +1,17 @@
+{# Macros pour les cards - Composant réutilisable #} {% macro feature_card(icon, title, description) %}
+<div class="feature-card">
+  <div class="feature-card-header">
+    <h3 class="feature-card-title">{{ icon }} {{ title }}</h3>
+  </div>
+  <p class="feature-card-description">{{ description }}</p>
+</div>
+{% endmacro %} {% macro feature_card_grid(features) %}
+<div class="features-grid">{% for feature in features %} {{ feature_card(feature.icon, feature.title, feature.description) }} {% endfor %}</div>
+{% endmacro %} {% macro feature_cards_section(title, features) %}
+<section class="features">
+  <div class="container">
+    <h2 class="features-title">{{ title }}</h2>
+    {{ feature_card_grid(features) }}
+  </div>
+</section>
+{% endmacro %}

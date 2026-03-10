@@ -1,0 +1,35 @@
+services:
+  # Service principal de l'application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nomadgo-app
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - DEBUG=True
+      - DATABASE_URL=sqlite:///./nomadgo.db
+    volumes:
+      - .:/app
+      - nomadgo-db:/app/data
+    networks:
+      - nomadgo-network
+    command: python run.py
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  nomadgo-db:
+    driver: local
+
+networks:
+  nomadgo-network:
+    driver: bridge

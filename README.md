@@ -156,6 +156,26 @@ app.include_router(ma_route.router)
 - Les fichiers statiques (CSS, JS) se mettent à jour en temps réel en développement
 - Les templates Jinja2 sont reloaded en développement
 
+## 🎨 Visualisation 3D (Nouvelle Feature!)
+
+La page d'accueil inclut maintenant une **visualisation 3D interactive du van** utilisant **Three.js**.
+
+### Fonctionnalités 3D:
+
+- 🚐 Modèle 3D réaliste du van
+- 🔄 Rotation interactive à la souris
+- 🔍 Zoom avec la molette
+- 💫 Animation continue
+- ✨ Éclairage et ombres réalistes
+
+### Interactions:
+
+- **Clic + Déplacement**: Faire tourner le van
+- **Molette Souris**: Zoom avant/arrière
+- **Inactif**: Le van tourne automatiquement
+
+Pour plus de détails, voir [IMPROVEMENTS.md](IMPROVEMENTS.md)
+
 ## 🚀 Production
 
 Pour le déployer en production:

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="roadGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#333333;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky -->
+  <rect width="1200" height="400" fill="url(#skyGradient)"/>
+  
+  <!-- Mountains -->
+  <polygon points="0,400 300,250 600,400" fill="#8B7355" opacity="0.8"/>
+  <polygon points="400,400 700,200 1000,400" fill="#A0826D" opacity="0.8"/>
+  <polygon points="800,400 1000,300 1200,400" fill="#9B7D61" opacity="0.8"/>
+  
+  <!-- Road -->
+  <rect y="400" width="1200" height="200" fill="url(#roadGradient)"/>
+  
+  <!-- Road lines -->
+  <line x1="0" y1="450" x2="1200" y2="450" stroke="white" stroke-width="4" stroke-dasharray="80,40" opacity="0.7"/>
+  
+  <!-- Van body -->
+  <g transform="translate(600, 380)">
+    <!-- Van main body -->
+    <rect x="-120" y="-60" width="240" height="100" fill="#D4A574" rx="15"/>
+    
+    <!-- Van cabin -->
+    <rect x="-130" y="-70" width="70" height="50" fill="#D4A574" rx="10"/>
+    
+    <!-- Windshield -->
+    <rect x="-125" y="-65" width="55" height="40" fill="#87CEEB" opacity="0.6" rx="5"/>
+    
+    <!-- Windows -->
+    <rect x="-50" y="-40" width="40" height="35" fill="#87CEEB" opacity="0.5" rx="3"/>
+    <rect x="20" y="-40" width="40" height="35" fill="#87CEEB" opacity="0.5" rx="3"/>
+    <rect x="90" y="-40" width="35" height="35" fill="#87CEEB" opacity="0.5" rx="3"/>
+    
+    <!-- Door -->
+    <rect x="-15" y="0" width="45" height="40" fill="#B8956A" rx="3"/>
+    <circle cx="25" cy="20" r="4" fill="#888"/>
+    
+    <!-- Wheels -->
+    <circle cx="-80" cy="45" r="25" fill="#333"/>
+    <circle cx="-80" cy="45" r="18" fill="#555"/>
+    <circle cx="80" cy="45" r="25" fill="#333"/>
+    <circle cx="80" cy="45" r="18" fill="#555"/>
+    
+    <!-- Wheel details -->
+    <circle cx="-80" cy="45" r="12" fill="#888" opacity="0.3"/>
+    <circle cx="80" cy="45" r="12" fill="#888" opacity="0.3"/>
+    
+    <!-- Van roof rack -->
+    <rect x="-115" y="-65" width="230" height="6" fill="#8B6F47"/>
+    
+    <!-- Highlight on body (glossy effect) -->
+    <ellipse cx="-50" cy="-30" rx="80" ry="20" fill="white" opacity="0.15"/>
+  </g>
+  
+  <!-- Text overlay -->
+  <text x="600" y="550" font-size="48" font-weight="bold" fill="white" text-anchor="middle" letter-spacing="2">
+    🚐 NomadGo
+  </text>
+  <text x="600" y="590" font-size="20" fill="white" text-anchor="middle" opacity="0.9">
+    Découvrez la liberté du voyage
+  </text>
+</svg>

@@ -38,3 +38,6 @@ Thumbs.db
 
 # Fichiers statiques en production
 /staticfiles/
+
+# TODO
+TODO.md

@@ -1,8 +1,12 @@
 from fastapi import APIRouter, Depends, Form, HTTPException
 from sqlalchemy.orm import Session
 
-from ..database import get_db
-from ..models import Contact
+try:
+    from ..database import get_db
+    from ..models import Contact
+except ImportError:
+    from database import get_db
+    from models import Contact
 
 router = APIRouter(prefix="/api/contacts", tags=["contacts"])
 

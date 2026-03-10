@@ -1,0 +1,37 @@
+{# Macros pour le chatbot FAQ #} {% macro chatbot_widget() %}
+<div class="chatbot-widget" id="chatbot-widget">
+  <button class="chatbot-toggle" id="chatbot-toggle" title="Ouvrir le chat FAQ">💬</button>
+  <div class="chatbot-container" id="chatbot-container">{{ chatbot_window() }}</div>
+</div>
+{% endmacro %} {% macro chatbot_window() %}
+<div class="chatbot-window" id="chatbot-window">{{ chatbot_header() }} {{ chatbot_messages() }} {{ chatbot_input() }}</div>
+{% endmacro %} {% macro chatbot_header() %}
+<div class="chatbot-header">
+  <div class="chatbot-header-content">
+    <h3 class="chatbot-title">FAQ NomadGo</h3>
+    <p class="chatbot-subtitle">Besoin d'aide ?</p>
+  </div>
+  <button class="chatbot-close" id="chatbot-close" title="Fermer">✕</button>
+</div>
+{% endmacro %} {% macro chatbot_messages() %}
+<div class="chatbot-messages" id="chatbot-messages">
+  <!-- Messages apparaissent ici -->
+</div>
+{% endmacro %} {% macro chatbot_input() %}
+<div class="chatbot-input-area">
+  <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Posez votre question..." autocomplete="off" />
+  <button class="chatbot-send-btn" id="chatbot-send" title="Envoyer">➤</button>
+</div>
+{% endmacro %} {% macro message_user(text) %}
+<div class="chatbot-message chatbot-message--user">
+  <div class="chatbot-bubble">{{ text }}</div>
+</div>
+{% endmacro %} {% macro message_bot(text) %}
+<div class="chatbot-message chatbot-message--bot">
+  <div class="chatbot-bubble">{{ text }}</div>
+</div>
+{% endmacro %} {% macro faq_options() %}
+<div class="chatbot-faq-options" id="chatbot-faq-options">
+  <!-- Options apparaissent ici -->
+</div>
+{% endmacro %}

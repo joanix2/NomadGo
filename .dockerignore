@@ -1,0 +1,82 @@
+# Git
+.git/
+.gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environnement
+.env
+.env.local
+.env.*.local
+
+# Base de données
+*.db
+*.sqlite
+*.sqlite3
+nomadgo.db
+
+# Logs
+*.log
+logs/
+
+# Fichiers OS
+Thumbs.db
+.DS_Store
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Fichiers temporaires
+*.tmp
+tmp/
+temp/
+
+# Node/Build
+node_modules/
+dist/
+build/
+
+# Docker
+docker-compose.override.yml
+.docker/
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.iml
+.project
+.settings/
+
+# Tests
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Cache
+.cache/
+*.cache

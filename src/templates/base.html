@@ -1,3 +1,4 @@
+{% from "components/chatbot/macros.html" import chatbot_widget %}
 <!doctype html>
 <html lang="fr">
   <head>
@@ -5,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}NomadGo{% endblock %}</title>
     <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/chatbot.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/cards.css') }}" />
     {% block extra_css %}{% endblock %}
   </head>
   <body>
@@ -32,7 +35,11 @@
       </div>
     </footer>
 
+    <!-- Chatbot Widget -->
+    {{ chatbot_widget() }}
+
     <script src="{{ url_for('static', path='/js/main.js') }}"></script>
+    <script src="{{ url_for('static', path='/js/chatbot.js') }}"></script>
     {% block extra_js %}{% endblock %}
   </body>
 </html>
