@@ -70,40 +70,63 @@ NomadGo{% endblock %} {% block extra_css %}
   }
 
   .testimonials {
-    background: var(--light-color);
-    padding: 3rem 0;
-    margin-top: 3rem;
+    background: var(--off-white);
+    padding: 5rem 0;
+    margin-top: 0;
+  }
+
+  .testimonials h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2rem;
+    font-weight: 300;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--brown-dark);
+    letter-spacing: 1px;
   }
 
   .testimonials-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 2rem;
     margin-top: 2rem;
   }
 
   .testimonial-card {
-    background: white;
-    padding: 2rem;
-    border-radius: 10px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background: var(--cream);
+    padding: 2.5rem 2rem;
+    border-radius: 0;
+    border-top: 2px solid var(--gold);
+    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s ease;
+  }
+
+  .testimonial-card:hover {
+    box-shadow: 0 6px 28px rgba(201, 169, 110, 0.15);
+    transform: translateY(-4px);
   }
 
   .testimonial-text {
     font-style: italic;
-    color: #555;
-    margin-bottom: 1rem;
-    line-height: 1.6;
+    color: var(--brown-light);
+    margin-bottom: 1.2rem;
+    line-height: 1.8;
+    font-size: 0.9rem;
   }
 
   .testimonial-author {
-    font-weight: bold;
-    color: var(--primary-color);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    color: var(--gold-dark);
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
   }
 
   .stars {
-    color: #ffc107;
+    color: var(--gold);
     margin-bottom: 1rem;
+    font-size: 1rem;
+    letter-spacing: 2px;
   }
 
   .cta p {
@@ -232,7 +255,7 @@ NomadGo{% endblock %} {% block extra_css %}
 </section>
 
 <!-- Témoignages -->
-<section class="testimonials">
+<section class="testimonials" style="margin-top: 0">
   <div class="container">
     <h2>Ce que disent nos clients</h2>
     <div class="testimonials-grid">

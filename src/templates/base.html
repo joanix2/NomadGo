@@ -5,17 +5,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}NomadGo{% endblock %}</title>
-    <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', path='/css/chatbot.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', path='/css/cards.css') }}" />
-    <link rel="stylesheet" href="{{ url_for('static', path='/css/van3d.css') }}" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/style.css') }}?v=3" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/chatbot.css') }}?v=3" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/cards.css') }}?v=3" />
+    <link rel="stylesheet" href="{{ url_for('static', path='/css/van3d.css') }}?v=3" />
     {% block extra_css %}{% endblock %}
   </head>
   <body>
     <!-- Navigation -->
     <nav class="navbar">
       <div class="container">
-        <a href="/" class="logo"> NomadGo</a>
+        <a href="/" class="logo">NomadGo</a>
         <ul class="nav-links">
           <li><a href="/">Accueil</a></li>
           <li><a href="/vans">Nos Vans</a></li>
@@ -31,8 +32,9 @@
     <!-- Footer -->
     <footer class="footer">
       <div class="container">
-        <p>&copy; 2026 NomadGo. Tous droits réservés.</p>
-        <p>Explorez le monde en van aménagé ✈️</p>
+        <p>&copy; 2026 NomadGo &mdash; Vans aménagés de luxe</p>
+        <p style="margin-top: 0.6rem; color: rgba(201, 169, 110, 0.4); font-size: 0.6rem; letter-spacing: 3px">&#9670;</p>
+        <p>L'art de voyager sans compromis</p>
       </div>
     </footer>
 

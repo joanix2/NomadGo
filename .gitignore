@@ -40,4 +40,11 @@ Thumbs.db
 /staticfiles/
 
 # TODO
+
+# Fichiers 3D volumineux (> 100MB, dépassent la limite GitHub)
+*.obj
+*.glb
+*.gltf
+src/assets/3d/
+src/static/models/van.obj
 TODO.md

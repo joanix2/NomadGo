@@ -16,8 +16,13 @@ Base.metadata.create_all(bind=engine)
 # Initialiser FastAPI
 app = FastAPI(title="NomadGo")
 
+import time
+
 # Monter les fichiers statiques
 app.mount("/static", StaticFiles(directory="src/static"), name="static")
+
+# Version pour cache-busting CSS/JS en développement
+app.state.version = str(int(time.time()))
 
 # Configurer les templates Jinja2
 templates = Jinja2Templates(directory="src/templates")

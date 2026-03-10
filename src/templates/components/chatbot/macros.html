@@ -1,6 +1,8 @@
 {# Macros pour le chatbot FAQ #} {% macro chatbot_widget() %}
 <div class="chatbot-widget" id="chatbot-widget">
-  <button class="chatbot-toggle" id="chatbot-toggle" title="Ouvrir le chat FAQ">💬</button>
+  <button class="chatbot-toggle" id="chatbot-toggle" title="Ouvrir le chat FAQ">
+    <span class="material-icons">help</span>
+  </button>
   <div class="chatbot-container" id="chatbot-container">{{ chatbot_window() }}</div>
 </div>
 {% endmacro %} {% macro chatbot_window() %}
@@ -11,7 +13,9 @@
     <h3 class="chatbot-title">FAQ NomadGo</h3>
     <p class="chatbot-subtitle">Besoin d'aide ?</p>
   </div>
-  <button class="chatbot-close" id="chatbot-close" title="Fermer">✕</button>
+  <button class="chatbot-close" id="chatbot-close" title="Fermer">
+    <span class="material-icons">close</span>
+  </button>
 </div>
 {% endmacro %} {% macro chatbot_messages() %}
 <div class="chatbot-messages" id="chatbot-messages">
@@ -20,7 +24,9 @@
 {% endmacro %} {% macro chatbot_input() %}
 <div class="chatbot-input-area">
   <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Posez votre question..." autocomplete="off" />
-  <button class="chatbot-send-btn" id="chatbot-send" title="Envoyer">➤</button>
+  <button class="chatbot-send-btn" id="chatbot-send" title="Envoyer">
+    <span class="material-icons">send</span>
+  </button>
 </div>
 {% endmacro %} {% macro message_user(text) %}
 <div class="chatbot-message chatbot-message--user">

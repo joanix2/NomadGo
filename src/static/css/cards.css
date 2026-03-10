@@ -1,19 +1,22 @@
 /* ===========================
-   FEATURE CARDS - CSS
+   FEATURE CARDS
    =========================== */
 
 .features {
-  background: linear-gradient(to bottom, #f9f7f2 0%, #f5ede3 100%);
-  padding: 4rem 0;
+  background: var(--cream);
+  padding: 5rem 0;
+  margin: 0;
+  margin-bottom: 0;
 }
 
 .features-title {
-  font-size: 2.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-weight: 300;
   margin-bottom: 3rem;
   text-align: center;
-  color: var(--text-color);
-  font-weight: 600;
-  letter-spacing: 0.5px;
+  color: var(--brown-dark);
+  letter-spacing: 1px;
 }
 
 /* Features Grid - 3 colonnes */
@@ -26,32 +29,18 @@
 
 /* Feature Card */
 .feature-card {
-  background: white;
-  padding: 2.5rem;
-  border-radius: 12px;
-  box-shadow: 0 6px 12px rgba(107, 83, 68, 0.08);
+  background: var(--off-white);
+  padding: 2.5rem 2rem;
+  border-radius: 0;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.05);
   text-align: center;
-  border-top: 4px solid var(--luxury-gold);
-  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
-  position: relative;
-  overflow: hidden;
-}
-
-.feature-card::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 80px;
-  height: 4px;
-  background: linear-gradient(90deg, transparent 0%, var(--luxury-gold) 50%, transparent 100%);
-  transform: translateX(-50%);
-  border-radius: 2px;
+  border-top: 2px solid var(--gold);
+  transition: all 0.4s ease;
 }
 
 .feature-card:hover {
-  box-shadow: 0 12px 24px rgba(212, 165, 116, 0.2);
-  transform: translateY(-8px);
+  box-shadow: 0 6px 28px rgba(201, 169, 110, 0.15);
+  transform: translateY(-4px);
 }
 
 .feature-card-header {
@@ -59,17 +48,19 @@
 }
 
 .feature-card-title {
-  font-size: 1.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  font-weight: 400;
   margin: 0;
-  color: var(--luxury-brown);
-  font-weight: 600;
-  letter-spacing: 0.3px;
+  color: var(--brown-dark);
+  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .feature-card-description {
-  color: #666;
-  font-size: 0.95rem;
-  line-height: 1.6;
+  color: var(--brown-light);
+  font-size: 0.9rem;
+  line-height: 1.8;
   margin: 0;
 }
 
