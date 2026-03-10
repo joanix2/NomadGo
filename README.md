@@ -162,7 +162,7 @@ La page d'accueil inclut maintenant une **visualisation 3D interactive du van** 
 
 ### Fonctionnalités 3D:
 
-- 🚐 Modèle 3D réaliste du van
+- Modèle 3D réaliste du van
 - 🔄 Rotation interactive à la souris
 - 🔍 Zoom avec la molette
 - 💫 Animation continue

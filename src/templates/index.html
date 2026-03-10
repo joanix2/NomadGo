@@ -123,10 +123,51 @@ NomadGo{% endblock %} {% block extra_css %}
 </style>
 {% endblock %} {% block content %}
 <section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="/static/videos/presentation.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-overlay"></div>
   <div class="hero-content">
-    <h1>Bienvenue chez NomadGo 🚐</h1>
-    <p>Explorez le monde à bord de nos vans aménagés de luxe</p>
+    <h1>Bienvenue chez NomadGo</h1>
+    <p>Explorez le monde à bord de nos vans aménagés haut de gamme</p>
     <a href="/vans" class="btn btn-primary">Découvrir nos vans</a>
+  </div>
+</section>
+
+<!-- Storytelling brand pitch -->
+<section class="brand-story">
+  <div class="container">
+    <div class="brand-story-inner">
+      <span class="brand-story-eyebrow">Notre histoire</span>
+      <h2>La liberté ne devrait jamais faire de compromis.</h2>
+      <div class="brand-story-body">
+        <p>
+          Il y a des routes qui ne figurent sur aucune carte. Des levers de soleil que seuls ceux qui ont osé partir à l'aube connaissent. Nous avons conçu NomadGo pour ceux qui refusent de choisir
+          entre le confort d'un grand hôtel et l'ivresse d'un horizon sans limite.
+        </p>
+        <p>
+          Chacun de nos vans est une maison sur roues pensée dans les moindres détails avec des matériaux nobles, des finitions soignées et une technologie discrète. Parce que le luxe véritable, c'est
+          d'arriver là où personne n'est allé, sans jamais renoncer à ce qui fait l'essentiel.
+        </p>
+      </div>
+      <div class="brand-story-values">
+        <div class="brand-value">
+          <span class="brand-value-icon">✦</span>
+          <strong>Artisanat</strong>
+          <p>Chaque van est aménagé à la main, avec des matériaux sélectionnés pour leur beauté et leur durabilité.</p>
+        </div>
+        <div class="brand-value">
+          <span class="brand-value-icon">✦</span>
+          <strong>Liberté</strong>
+          <p>Aucun itinéraire imposé. Vous décidez du cap, nous vous donnons les moyens d'y aller en grand.</p>
+        </div>
+        <div class="brand-value">
+          <span class="brand-value-icon">✦</span>
+          <strong>Exclusivité</strong>
+          <p>Une flotte limitée, un service personnalisé. Votre expérience ne ressemblera à aucune autre.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 

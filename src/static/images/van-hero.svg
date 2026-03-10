@@ -63,7 +63,7 @@
   
   <!-- Text overlay -->
   <text x="600" y="550" font-size="48" font-weight="bold" fill="white" text-anchor="middle" letter-spacing="2">
-    🚐 NomadGo
+     NomadGo
   </text>
   <text x="600" y="590" font-size="20" fill="white" text-anchor="middle" opacity="0.9">
     Découvrez la liberté du voyage

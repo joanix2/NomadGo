@@ -6,7 +6,7 @@ La page d'accueil a été complètement restructurée pour fournir une meilleure
 
 ## ✨ Nouvelles Fonctionnalités
 
-### 1. **Visualisation 3D du Van avec Three.js** 🚐
+### 1. **Visualisation 3D du Van avec Three.js**
 
 - **Technologie**: Three.js (bibliothèque WebGL)
 - **Fonctionnalités**:

@@ -1,4 +1,4 @@
-# 🚐 Modèles 3D - NomadGo
+# Modèles 3D - NomadGo
 
 Ce dossier contient les modèles 3D GLB (glTF Binary) pour la visualisation 3D des vans.
 

@@ -6,7 +6,7 @@ La page d'accueil de NomadGo a été entièrement rénovée pour offrir une exp�
 
 ## ✨ Nouvelles Fonctionnalités
 
-### 1. 🚐 Visualisation 3D Interactive
+### 1. Visualisation 3D Interactive
 
 - **Technologie**: Three.js (WebGL)
 - **Modèle**: Van aménagé réaliste en 3D
