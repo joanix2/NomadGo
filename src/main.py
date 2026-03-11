@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
+from uvicorn.middleware.proxy_headers import ProxyHeadersMiddleware
 
 from .routes import pages, vans, contacts
 from .database import engine, Base
@@ -15,6 +16,10 @@ Base.metadata.create_all(bind=engine)
 
 # Initialiser FastAPI
 app = FastAPI(title="NomadGo")
+
+# Faire confiance aux headers du reverse proxy (X-Forwarded-Proto, X-Forwarded-For)
+# Permet à url_for() de générer des URLs en https:// derrière un proxy SSL
+app.add_middleware(ProxyHeadersMiddleware, trusted_hosts="*")
 
 import time
 
